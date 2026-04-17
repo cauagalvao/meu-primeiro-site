@@ -1,0 +1,53 @@
+<!DOCTYPE html> <!-- a versao do htlm que eta usando-->
+<!-- ela busca a versao mais recente e padrao-->
+
+<html lang="pt-br">
+<!-- linguagem do documento-->
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8"> <!-- caractere padrao -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>IA de CSS</title>
+    
+</head>
+
+<body>
+
+    <h1> Gerador de CSS com IA ⚡</h1>
+    <!-- titulo (headline - h1), h2 meno importsnte e assim por diante-->
+
+    <p>Escreva para a IA oque voce deseja</p>
+
+<textarea rows="3" class="caixa-texto" placeholder="Escreva seu prompt"></textarea>
+
+<button class = "botao-gerar"> Gerar Codigo ⚡</button>
+
+<div class="resultado">
+
+        <div>
+            <h2>Código</h2>
+            <p class="bloco-codigo"></p>
+        </div>
+
+        <div>
+            <h2>Preview</h2>
+            <iframe class="resultado-codigo"></iframe>
+        </div>
+
+    </div>
+
+
+</body>
+
+<script src="scripts.js">
+    
+</script>
+
+</html>
